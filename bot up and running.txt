@@ -1,0 +1,10 @@
+HOW TO RUN FOREVER YOUR TELEGRAM PYTHON BOT ON A CPANEL SHARED HOST?
+
+video source: https://www.aparat.com/v/y977om5
+
+to see all running apps:
+	ps -aux
+
+to make your telegram bot run forever:
+	chmod +x app.py
+	nohup python app.py
